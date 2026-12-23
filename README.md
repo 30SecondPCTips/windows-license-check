@@ -64,6 +64,7 @@ $info.LicenseType   # Retail, OEM, Volume or Unknown
 
 ## Learn more
 
+- Windows not activated? [windows-not-activated](https://github.com/30SecondPCTips/windows-not-activated) finds out why (motherboard change, update, reinstall) and what fixes it
 - Watch: [OEM or Retail Windows key? Know this before you pay](https://www.youtube.com/shorts/OnktGw5Gk5Q) (30-second video)
 - Full guide: [OEM vs Retail Windows Keys: what's the difference and how to check yours](https://kbkeys.com/oem-vs-retail-windows-keys/)
 - More short tips: [30 Second PC Tips on YouTube](https://www.youtube.com/@30SecondPCTips)
