@@ -21,7 +21,7 @@ It reads the same information as `slmgr /dli`, then tells you what it means for 
 
 ## How to run it
 
-1. Download [`Check-WindowsLicense.ps1`](Check-WindowsLicense.ps1): open the file, then click the download button.
+1. Download [`Check-WindowsLicense.ps1`](https://github.com/30SecondPCTips/windows-license-check/releases/latest/download/Check-WindowsLicense.ps1). One click: the file goes to your Downloads folder.
 2. Open the Start menu, type **PowerShell** and open **Windows PowerShell**.
 3. Paste this line and press Enter:
 
